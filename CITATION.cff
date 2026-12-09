@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Bitte diese Forschungsfassung unter Angabe von Autor, Titel und Version zitieren."
+title: "Cooperative Frontier Defense – When Defense Thinks Ahead"
+version: "0.4.5"
+authors:
+  - family-names: "Davis"
+    given-names: "Stephan A."
+keywords:
+  - cooperative AI
+  - cybersecurity
+  - research essay
+  - synthetic lab
+abstract: "Deutsch-englischer Forschungsessay, synthetisches Messinstrument L3.6.1 und L4-Pre-Design v0.1-pre. Operativer L4-Start NO-GO."

@@ -1,0 +1,16 @@
+# Private archive protection (defense in depth; not a substitute for scanning)
+/research/historical_archives/
+/research/reviews/
+/lab/L3.6.1/references/
+/lab/L3.6.1/runs/run_*/
+/lab/L3.6.1/runs/legacy_reproduction/
+/private/
+/internal/
+*.pem
+*.key
+.env
+.env.*
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/.DS_Store

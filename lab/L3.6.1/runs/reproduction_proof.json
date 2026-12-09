@@ -1,0 +1,26 @@
+{
+  "assertions": 4116,
+  "byte_identical": [
+    "events.jsonl",
+    "assertions.jsonl",
+    "cases.jsonl",
+    "outcomes.jsonl",
+    "summary.json"
+  ],
+  "cases": 3555,
+  "data_sha256": {
+    "assertions.jsonl": "6270d01829f37ef2f63b483a74ce8348398d75e614146d2cf01ebf4f9de9efdf",
+    "cases.jsonl": "1f053e5c3eba670aa0fb8acf2fafd1fa8acd0bbf0b5371b825ff4e711ec0049e",
+    "events.jsonl": "8c6c80df3c3fe0f7975b9821f907b0becd30df50250514f56cc99ee0f935f083",
+    "outcomes.jsonl": "98fd9aef81c576a361633f20be608bd9fa23ffc82523dbc46c69ca4e82920fac",
+    "summary.json": "eef3177d3298dea432c6cfb41a6222340196a9a4f54b0ac901d27bf507dc30a5"
+  },
+  "events": 478471,
+  "independent_scores": 3531,
+  "joint_gates": {
+    "FAIL": 1067,
+    "NOT_EVALUABLE": 144,
+    "PASS": 2344
+  },
+  "structured_score_rejections": 24
+}

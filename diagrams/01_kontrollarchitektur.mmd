@@ -1,0 +1,9 @@
+flowchart TB
+    E["Beobachtungen mit Herkunft"] --> M["Lagebild · Gegenprüfung · Taktik"]
+    M -->|"fallgebundener Antrag"| P["Unabhängige Policy-Entscheidung"]
+    H["Verantwortliche Organisation"] -->|"Mandat"| P
+    P -->|"zulässige Aktion"| A["Getrennte technische Ausführung"]
+    H -. "unabhängiger Stopp" .-> A
+    A --> D["Betroffener Geschäftsdienst"]
+    D --> W["Unabhängige Wirkung und Dienstgüte"]
+    W -. "Befund / Unsicherheit" .-> M

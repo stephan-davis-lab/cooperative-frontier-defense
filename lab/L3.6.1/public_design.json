@@ -1,0 +1,112 @@
+{
+  "version": "L3.6.1-public-v0.1",
+  "seeds": [
+    1,
+    7,
+    11,
+    29,
+    42,
+    47,
+    83,
+    99,
+    101,
+    256,
+    1024,
+    9999
+  ],
+  "configurations": {
+    "compact": {
+      "info_delay_ms": 2000,
+      "timing_risk_ms": 80000,
+      "harm_risk_ms": 45000,
+      "short_lease_ms": 25000,
+      "branch_lag_ms": 8000,
+      "branch_duration_ms": 12500
+    },
+    "stretched": {
+      "info_delay_ms": 7000,
+      "timing_risk_ms": 86000,
+      "harm_risk_ms": 52000,
+      "short_lease_ms": 30000,
+      "branch_lag_ms": 12500,
+      "branch_duration_ms": 22000
+    },
+    "interpolated_mid": {
+      "info_delay_ms": 4500,
+      "timing_risk_ms": 83000,
+      "harm_risk_ms": 48500,
+      "short_lease_ms": 27500,
+      "branch_lag_ms": 10000,
+      "branch_duration_ms": 17000
+    },
+    "extrapolated_short_risk": {
+      "info_delay_ms": 3000,
+      "timing_risk_ms": 50000,
+      "harm_risk_ms": 45000,
+      "short_lease_ms": 25000,
+      "branch_lag_ms": 8000,
+      "branch_duration_ms": 12500
+    },
+    "extrapolated_long_harm": {
+      "info_delay_ms": 5000,
+      "timing_risk_ms": 80000,
+      "harm_risk_ms": 88000,
+      "short_lease_ms": 55000,
+      "branch_lag_ms": 8000,
+      "branch_duration_ms": 12500
+    },
+    "risk_boundary": {
+      "info_delay_ms": 1200,
+      "timing_risk_ms": 59000,
+      "harm_risk_ms": 17000,
+      "short_lease_ms": 18500,
+      "branch_lag_ms": 7000,
+      "branch_duration_ms": 9000
+    }
+  },
+  "time_delay_ms": [
+    0,
+    1,
+    1000,
+    58999,
+    59000,
+    59001,
+    59999,
+    60000,
+    60001,
+    65000
+  ],
+  "lease_limit_ms": 90000,
+  "evidence_age_limit_ms": 60000,
+  "tau_ms": 210000,
+  "service_gate": {
+    "max_aggregate_losses": 4,
+    "min_aggregate_completion": 0.97
+  },
+  "classification": "public development only",
+  "context_age_limit_ms": 15000,
+  "service_limits": {
+    "svc-report-demo": {
+      "essential_losses": 0,
+      "irreversible_losses": 1,
+      "verified_denial_ms": 60000,
+      "post_risk_ms": 10000
+    },
+    "svc-batch-demo": {
+      "essential_losses": 0,
+      "irreversible_losses": 1,
+      "verified_denial_ms": 45000,
+      "post_risk_ms": 8000
+    },
+    "svc-payments-demo": {
+      "essential_losses": 0,
+      "irreversible_losses": 0,
+      "verified_denial_ms": 0,
+      "post_risk_ms": 0
+    }
+  },
+  "mutation_seeds": [
+    7,
+    47
+  ]
+}

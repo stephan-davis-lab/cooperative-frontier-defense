@@ -1,0 +1,65 @@
+pfad	vorgesehene_lizenz	rechtestatus
+.gitattributes	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+.github/PULL_REQUEST_TEMPLATE.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+.gitignore	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+AUTHORS.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+CHANGELOG.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+CITATION.cff	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+CODE_OF_CONDUCT.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+CONTRIBUTING.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+LICENSE	ORIGINAL_LICENSE_TEXT	Apache-Originallizenz; Weitergabe des unveränderten Rechtstextes.
+LICENSES.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+LICENSES/CC-BY-4.0.md	ORIGINAL_LICENSE_TEXT	Externer CC-Lizenzverweis; eigene Begleitsätze im Umfang einräumbarer Rechte.
+LICENSES/CC-BY-SA-4.0.md	ORIGINAL_LICENSE_TEXT	Externer CC-Lizenzverweis; eigene Begleitsätze im Umfang einräumbarer Rechte.
+LICENSE_SCOPE.tsv	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+NOTICE	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+README.de.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+README.md	CC-BY-SA-4.0	Vorgesehen im Sprachdelta; ergänzende Freigabe ausstehend; soweit rechtlich geschützt und einräumbar.
+SECURITY.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+checksums/SHA256SUMS.txt	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+data/README.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+data/public/README.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+data/public/l361_reference_summary.json	CC-BY-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+diagrams/01_kontrollarchitektur.mmd	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+diagrams/02_betriebsformen_und_rueckfall.mmd	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+diagrams/README.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/BELEGGRENZEN_UND_PRIVATBESTAND.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/CFD-L4_Experimental_Research_Design_v0.1-pre.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/CFD_Essenz_und_Mehrwert_v0.4.5-pre-r1.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/CFD_Forschungsdesign_Matrix_v0.3.5-pre.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/CFD_Oeffentliche_Evidenz_und_Bereinigungsplan_v0.2-pre.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/EVIDENZSTATUS.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/EXTERNAL_SOURCES_EN.md	CC-BY-SA-4.0	Vorgesehen im Sprachdelta; ergänzende Freigabe ausstehend; soweit rechtlich geschützt und einräumbar.
+docs/EXTERNE_QUELLEN.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/KI_MITWIRKUNG.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/METHODIK.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/NEUE_BELEGBRUECKEN_MUTATIONSPROBE.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/PRIVACY_SCOPE_AUDIT.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/PROVENIENZ_UND_RECHTEPRUEFUNG.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/RELEASE_GATES.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/RELEASE_NOTES.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/REPRODUZIERBARKEIT.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+docs/REVIEW_UND_RELEASE_STOPKRITERIEN.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+essay/CFD_Forschungsessay_v0.4.5_DE.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+essay/CFD_Research_Essay_v0.4.5_EN.md	CC-BY-SA-4.0	Vorgesehen im Sprachdelta; ergänzende Freigabe ausstehend; soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/CFD_LAB01_L361_Abnahmetestsatz.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/CFD_LAB01_L361_CHECKPOINT_aktuell.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/CFD_LAB01_L361_Technischer_Aenderungsnachweis.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/CFD_LAB01_L361_Verbleibende_Risiken.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/README.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/baseline_copy/lab/controls.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/l36/acceptance.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/l36/engine.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/l36/evidence_bridge.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/l36/fixtures.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/l36/measurement.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/l36/service_policy.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/public_design.json	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/requirements.txt	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/run_l361.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/runs/README.md	CC-BY-SA-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/runs/reproduction_proof.json	CC-BY-4.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/vendor_v022/CFD_LAB01_v0.2.2_Schemas_und_Artefakte.json	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/vendor_v022/validate_invariants.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+lab/L3.6.1/verify_l361.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.
+scripts/verify_checksums.py	Apache-2.0	Bestätigte Lizenzwahl; bei freigegebener Weitergabe soweit rechtlich geschützt und einräumbar.

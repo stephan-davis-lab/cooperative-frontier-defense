@@ -1,0 +1,11 @@
+flowchart TB
+    L["Offlinefähiges On-Premises"] --> K["Lokaler Schutzkern"]
+    A["Lokale Modelle mit kontrollierter Anbindung"] --> K
+    H["Hybrides Consortium"] --> K
+    X["Externe Hinweise und Updates"] -. "nach Freigabe" .-> A
+    Y["Externe Frontier-Modelle"] -. "begrenzte Beratung" .-> H
+    K --> Q{"Pflichtfunktionen aktuell geprüft?"}
+    Q -->|"ja"| V["Zugesagter Schutzbetrieb"]
+    Q -->|"Teilfunktion"| F["Geprüfter Grundschutz"]
+    Q -->|"Befugnis-/Belegpfad fehlt"| S["Neue taktische Schreibwirkungen aussetzen"]
+    F -->|"neue Prüfung"| Q
