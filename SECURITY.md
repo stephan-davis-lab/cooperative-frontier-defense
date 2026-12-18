@@ -1,15 +1,17 @@
-# Sicherheitsmeldungen für Cooperative Frontier Defense
+# Security Reporting for Cooperative Frontier Defense
 
-## Vertraulicher Meldeweg
+*English translation of the [German original (v0.4.5)](https://github.com/stephan-davis-lab/cooperative-frontier-defense/blob/v0.4.5/SECURITY.md), December 18, 2026. The reporting policy is unchanged.*
 
-Für vertrauliche technische Sicherheitsmeldungen zu Cooperative Frontier Defense (CFD) erreichst Du den Herausgeber unter **`stephan@stephanadavis.de`**. Der tatsächliche Empfang einer harmlosen Testnachricht wurde am 20. November 2026 bestätigt. Bitte sende zunächst nur eine kurze Beschreibung, die betroffene Version und nach Möglichkeit einen Dateipfad oder Hash – **keine Zugangsdaten, privaten Protokolle oder sensiblen Anhänge**. Normale E-Mail ist nicht automatisch Ende-zu-Ende-verschlüsselt; bei besonders schutzbedürftigen Informationen stimmen wir vorab einen geeigneten Übermittlungsweg ab. GitHub Private Vulnerability Reporting ist zusätzlich vorgesehen, aber noch nicht als aktiv oder getestet ausgewiesen.
+## Confidential Reporting Channel
 
-## Welche Befunde hierher gehören
+For confidential technical security reports concerning Cooperative Frontier Defense (CFD), you can contact the publisher at **`stephan@stephanadavis.de`**. Actual receipt of a harmless test message was confirmed on November 20, 2026. Initially, please send only a brief description, the affected version, and, if possible, a file path or hash — **no credentials, private logs, or sensitive attachments**. Ordinary email is not automatically end-to-end encrypted; for particularly sensitive information, we will agree in advance on an appropriate means of transmission. GitHub Private Vulnerability Reporting is also planned, but has not yet been identified as active or tested.
 
-Diese Richtlinie gilt für den CFD-Dateisatz, das synthetische Labor L3.6.1, den Verifikator und die verteilten Forschungsartefakte. Melde beispielsweise einen Verdacht auf veränderte Artefakte, unbeabsichtigt enthaltene private Daten oder eine Verletzung der dokumentierten Ausführungsgrenzen. Wissenschaftliche Gegenbefunde ohne Sicherheitsauswirkung können gemäß [CONTRIBUTING.md](CONTRIBUTING.md) öffentlich diskutiert werden. Der operative L4-Start bleibt gesperrt.
+## Findings Within Scope
 
-Nenne für die erste Nachricht die betroffene Version oder den Commit, gegebenenfalls den Dateipfad bzw. Hash und eine kurze Beschreibung der möglichen Auswirkung. Ein bereinigtes synthetisches Beispiel oder die beobachtete Abweichung genügt, wenn diese Informationen bedenkenlos teilbar sind. Sensible Details, Zugangsdaten, Privatprotokolle und personenbezogene Rohdaten gehören weder in ein öffentliches Issue noch in einen Pull Request. Kläre für vertrauliche Anlagen zunächst einen geeigneten Übermittlungsweg.
+This policy covers the CFD file set, the synthetic L3.6.1 laboratory, the verifier, and the distributed research artifacts. Report, for example, suspected tampering with artifacts, inadvertently included private data, or a violation of the documented execution boundaries. Scientific counterfindings without security implications may be discussed publicly in accordance with [CONTRIBUTING.md](CONTRIBUTING.md). The start of operational L4 remains blocked.
 
-## Bearbeitung
+In your initial message, identify the affected version or commit, the file path or hash if applicable, and briefly describe the potential impact. A sanitized synthetic example or the observed deviation is sufficient if that information can be shared safely. Sensitive details, credentials, private logs, and raw personal data belong neither in a public issue nor in a pull request. First agree on an appropriate means of transmission for confidential attachments.
 
-Der Herausgeber Stephan A. Davis prüft eingegangene Meldungen, klärt die betroffene Fassung und stimmt Rückfragen und eine mögliche Offenlegung mit der meldenden Person ab. Die Priorität richtet sich nach den möglichen Folgen. Eine Namensnennung wird mit der meldenden Person abgestimmt. Korrekturen werden einer nachvollziehbaren Version zugeordnet. Eine feste Reaktionsfrist ist bislang nicht vereinbart. Für Sicherheitsprobleme eines getrennten Anbieterdienstes ist dessen Betreiber zuständig.
+## Handling Reports
+
+The publisher, Stephan A. Davis, reviews incoming reports, identifies the affected version, and coordinates follow-up questions and any potential disclosure with the reporter. Priority is determined by the potential consequences. Any attribution by name is agreed with the reporter. Corrections are assigned to a traceable version. No fixed response time has yet been agreed. Security issues affecting a separate provider's service are the responsibility of that service's operator.
